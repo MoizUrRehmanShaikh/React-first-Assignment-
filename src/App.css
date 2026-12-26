@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* Navbar */
+
+.navbar {
+  background: #172554;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar button {
+  margin-left: 10px;
+  background: white;
+  color: #172554;
+}
+
+/* Container */
+
+.container {
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+/* Profile */
+
+.profile {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.profile img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile h1 {
+  margin: 15px 0;
+  color: #172554;
+}
+
+.profile p {
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+/* Sections */
+
+.section {
+  background: white;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.section h2 {
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.section ul {
+  padding-left: 25px;
+}
+
+.section li {
+  margin: 8px 0;
+}
+
+/* Form */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+textarea {
+  height: 120px;
+}
+
+/* Buttons */
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #172554;
+  color: white;
+}
+
+form button {
+  background: #172554;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+  }
+
+  .navbar {
+    padding: 15px;
+  }
+}
