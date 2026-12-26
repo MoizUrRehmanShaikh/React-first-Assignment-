@@ -34,12 +34,12 @@ function Home() {
 
         <h2>My Skills</h2>
 
-        <ul>
+        <ol>
           <li>HTML</li>
           <li>CSS</li>
           <li>JavaScript</li>
           <li>React JS</li>
-        </ul>
+     </ol>
 
       </div>
 
